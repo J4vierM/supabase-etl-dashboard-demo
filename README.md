@@ -7,7 +7,7 @@ and a **Streamlit** dashboard shows the KPIs.
 
 > All data is fictional ("Brightside Supply Co.", a hardware distributor with 4 stores).
 
-**Live dashboard:** _link coming soon_
+**Live dashboard:** https://brightside-sales-demo.streamlit.app
 
 ## Architecture
 
