@@ -1,0 +1,30 @@
+name: Daily ETL
+
+on:
+  schedule:
+    - cron: "0 9 * * *"     # every day at 09:00 UTC
+  workflow_dispatch:         # "Run workflow" button for manual runs
+
+jobs:
+  etl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements-etl.txt
+
+      - name: Run tests
+        run: python -m pytest -q
+
+      - name: Run pipeline
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          ETL_TRIGGER: ${{ github.event_name }}
+        run: python -m etl.pipeline

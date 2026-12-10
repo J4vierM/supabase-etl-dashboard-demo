@@ -1,0 +1,21 @@
+product_id,product_name,category,unit_cost
+P1001,Cordless Drill 18V,Power Tools,52.0
+P1002,Impact Driver 20V,Power Tools,61.0
+P1003,Circular Saw 7in,Power Tools,48.0
+P1004,Orbital Sander,Power Tools,27.0
+P2001,Claw Hammer 16oz,Hand Tools,6.5
+P2002,Screwdriver Set 12pc,Hand Tools,8.0
+P2003,Adjustable Wrench 10in,Hand Tools,7.2
+P2004,Tape Measure 25ft,Hand Tools,4.1
+P3001,Wood Screws 1lb,Fasteners,3.0
+P3002,Drywall Anchors 50pc,Fasteners,2.4
+P3003,Hex Bolts Kit,Fasteners,5.5
+P4001,Interior Paint 1gal,Paint,14.0
+P4002,Paint Roller Kit,Paint,5.0
+P4003,Painter's Tape 3pk,Paint,3.6
+P5001,LED Bulb 4pk,Electrical,4.8
+P5002,Extension Cord 25ft,Electrical,7.5
+P5003,Smart Plug 2pk,Electrical,9.0
+P6001,Garden Hose 50ft,Outdoor,13.0
+P6002,Pruning Shears,Outdoor,6.0
+P6003,Work Gloves,Outdoor,2.2

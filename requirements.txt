@@ -1,0 +1,5 @@
+# Used by Streamlit Community Cloud to run the dashboard
+streamlit>=1.40
+pandas>=2.2,<3
+SQLAlchemy>=2.0
+psycopg[binary]>=3.2
