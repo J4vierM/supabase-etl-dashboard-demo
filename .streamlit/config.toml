@@ -1,0 +1,20 @@
+# Theme inspired by a navy / cream / coral palette:
+# two main colors (navy + cream) and one accent used sparingly (coral).
+[theme]
+base = "light"
+primaryColor = "#FF6B5B"
+backgroundColor = "#F4EDE0"
+secondaryBackgroundColor = "#EAE0CF"
+textColor = "#14213D"
+borderColor = "#DACDB5"
+baseRadius = "large"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap"
+headingFont = "Manrope:https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600&display=swap"
+headingFontWeights = [300, 400, 400, 600, 600, 600]
+chartCategoricalColors = ["#14213D", "#4A6491", "#93A6C4", "#FF6B5B"]
+
+[theme.sidebar]
+backgroundColor = "#14213D"
+secondaryBackgroundColor = "#22325A"
+textColor = "#F4EDE0"
+borderColor = "#2E3F69"
