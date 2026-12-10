@@ -6,13 +6,14 @@ Secrets:      DATABASE_URL_READONLY in .streamlit/secrets.toml or the environmen
 from __future__ import annotations
 
 import os
+from pathlib import Path
 
 import altair as alt
 import pandas as pd
 import streamlit as st
 from sqlalchemy import create_engine, text
 
-st.set_page_config(page_title="Brightside Supply · Sales dashboard", page_icon="📊", layout="wide")
+st.set_page_config(page_title="Brightside Supply · Sales dashboard", page_icon=str(Path(__file__).parent / "assets" / "favicon.png"), layout="wide")
 
 # Palette: two main colors (navy, cream) + one accent used sparingly (coral)
 NAVY, CREAM, CORAL = "#14213D", "#F4EDE0", "#FF6B5B"
@@ -35,7 +36,8 @@ st.markdown(f"""
     display: inline-block; font-size: .72rem; letter-spacing: .08em; text-transform: uppercase;
     border: 1px solid rgba(244,237,224,.35); border-radius: 999px; padding: .2rem .7rem; margin-bottom: .9rem;
   }}
-  .hero .tag b {{ color: {CORAL}; }}
+  .hero .tag .dot {{ display: inline-block; width: 7px; height: 7px; border-radius: 50%;
+                     background: {CORAL}; margin-right: .55rem; vertical-align: middle; }}
   .hero h1 {{ font-family: Manrope, sans-serif; font-weight: 300; font-size: 2.6rem; line-height: 1.1;
              color: {CREAM}; margin: 0 0 .6rem; padding: 0; letter-spacing: -.02em; }}
   .hero p {{ color: rgba(244,237,224,.72); font-size: .92rem; margin: 0; max-width: 60rem; }}
@@ -88,7 +90,7 @@ if not _db_url():
 
 st.markdown("""
 <div class="hero">
-  <div class="tag"><b>●</b>&nbsp; Live · refreshed daily by GitHub Actions</div>
+  <div class="tag"><span class="dot"></span>Live · refreshed daily by GitHub Actions</div>
   <h1>Brightside Supply Co.<br>Sales dashboard</h1>
   <p>Fictional data. Pipeline: Excel/CSV → Python (pandas) → Supabase PostgreSQL → this dashboard.</p>
   <div class="bar"></div>
